@@ -12,7 +12,7 @@ Se o modelo de clicar nas dicas não funcionar com você, atualize seu browser.
 No chrome e firefox atualizados elas funcionam direitinho.
 
 **esse_eh_o_nome_da_questao:** Aqui vai a descrição da questão.
-[Aqui vai a Resposta](02_lacos/esse_eh_o_nome_da_questao.md)
+[Aqui vai a Resposta](02_lacos/esse_eh_o_nome_da_questao)
 
     >> símbolos que representam a ENTRADA de dados.
     >> A entrada pode ter mais de uma linha.
@@ -33,7 +33,7 @@ Quando tiver uma dica, que você **SÓ** deve **VER** se estiver com dificuldade
 ---
 ## Nivel fácil
 
-**soma_ascii:** Dada uma string como entrada determinar a soma do código ascii de seus caracteres.[Respostas](04_strings/soma_ascii.md)
+**soma_ascii:** Dada uma string como entrada determinar a soma do código ascii de seus caracteres.[Respostas](04_strings/soma_ascii)
 <details><summary> _Clique para ver a Dica_ </summary>
 Para sabe o numero de um caractere m python use: ord(caractere)
 </details>

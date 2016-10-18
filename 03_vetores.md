@@ -10,7 +10,7 @@ Do or do not. There is no try.
 ## FÁCEIS
 
 **menor_vetor:** Leia um vetor de inteiros e imprima o menor valor.  
-[Respostas](03_vetores/menor_vetor.md)
+[Respostas](03_vetores/menor_vetor)
 <details><summary>_Clique para a Dica_</summary>
 ```
 	percorra o vetor usando uma variavel auxiliar para guardar o menor valor encontrado
@@ -24,7 +24,7 @@ Do or do not. There is no try.
 
 
 **fibonacci:** Crie uma função que receba a quantidade n de termos e imprima os n termos da sequência de fibonacci.
-[Respostas](03_vetores/fibonacci.md)
+[Respostas](03_vetores/fibonacci)
 <details><summary>_Clique para a Dica_</summary>
 ```
 inicie as duas primeiras posicoes com 0, 1 respectivamente
@@ -39,7 +39,7 @@ Curioso sobre a sequencia de fibbonaci? veja mais sobre https://en.wikipedia.org
 
 **busca_linear:** A Busca Linear é um processo de busca de um elemento x em um vetor L que testa sequencialmente cada elemento de L e encerra quando x é encontrado (busca com sucesso) ou quando o final de L é extrapolado(busca sem sucesso). Dados como
 entrada um vetor de números L e um número x, determinar utilizando busca linear se x está ou não presente em L.
-[Respostas](03_vetores/busca_linear.md)
+[Respostas](03_vetores/busca_linear)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	leia o numero
@@ -59,7 +59,7 @@ entrada um vetor de números L e um número x, determinar utilizando busca linea
 	>> falso
 
 **maior_menor:** Faça um programa que leia 15 números inteiros e os armazene em um vetor A. Determine então qual o maior e o menor destes números e quantas vezes este maior e este menor ocorrem no vetor. No final, apresente esses valores.
-[Respostas](03_vetores/maior_menor.md)
+[Respostas](03_vetores/maior_menor)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	uma das formas de fazer eh a seguinte
@@ -77,7 +77,7 @@ entrada um vetor de números L e um número x, determinar utilizando busca linea
 	<< apareceu: 1x
 
 **vetor_reverso:** Faça um programa que receba um vetor A de 10 elementos e construa um vetor B que possui os mesmos números de A, sendo que na ordem invertida.
-[Respostas](03_vetores/vetor_reverso.md)
+[Respostas](03_vetores/vetor_reverso)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	depois de preencher o vetor A faca
@@ -90,11 +90,11 @@ entrada um vetor de números L e um número x, determinar utilizando busca linea
 	<< 5 1 2 4 3
 
 **vetor_primos:** Escreva um programa que determine os 30 primeiros números primos e armazene-os em um vetor chamado PRIMOS. No final, apresente o conteúdo do vetor.
-[Respostas](03_vetores/vetor_primos.md)
+[Respostas](03_vetores/vetor_primos)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	use uma funcao que determina se um numero eh primo
-	se tiver duvidas com isto olhe esta resolucao que fizemos na secao de lacos [Resolucao eh_primo](02_lacos/eh_primo.md)
+	se tiver duvidas com isto olhe esta resolucao que fizemos na secao de lacos [Resolucao eh_primo](02_lacos/eh_primo)
 	depois disto basta fazer um laco indo de 2 ate 100 (ate la voce ja tera encontrado 30 primos)
 	e sempre que encontra um numero primo atraves da funcao eh_primo adicione ao vetor, quando tiver 30 numeros pare o laco
 ```
@@ -103,21 +103,21 @@ entrada um vetor de números L e um número x, determinar utilizando busca linea
 	<< 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113
 
 **uniao_vetores:** Faça um programa que leia dois vetores A e B de 6 elementos. A só deverá aceitar valores pares enquanto que B só receberá valores ímpares. O programa deve alertar caso valores errados sejam passados e pedir pro usuário informar um valor correto. Apresentar um vetor C formado pela união dos elementos de A e B (C deverá ter 12 elementos).
-[Respostas](03_vetores/uniao_vetores.md)
+[Respostas](03_vetores/uniao_vetores)
 
 **iguaisa30:** Faça um programa que preencha um vetor com quinze elementos inteiros e verifique a existência de elementos iguais a 30, mostrando as posições em que apareceram.
-[Respostas](03_vetores/iguaisa30.md)
+[Respostas](03_vetores/iguaisa30)
 
 **busca_rep:** Faça um programa que receba um vetor de 10 elementos positivos e que o usuário possa pesquisar se um determinado elemento existe no vetor. Caso exista o programa exibirá o índice no qual o valor está posicionado; caso contrário, mostrar que o elemento não existe no vetor. O programa deve possibilitar que o usuário faça quantas pesquisas ele quiser, só encerrando quando o usuário informar um número negativo.
-[Respostas](03_vetores/busca_rep.md)
+[Respostas](03_vetores/busca_rep)
 
 **vetor_semrep:** Faça um programa que receba 20 números do usuário e armazene-os em um vetor. O programa não pode aceitar valores repetidos, pedindo para o usuário informar outro número até que este apresente um número não repetido.
-[Respostas](03_vetores/vetor_semrep.md)
+[Respostas](03_vetores/vetor_semrep)
 
 ## MÉDIAS
 
 **somatorio_vetor:** Crie uma função que receba um vetor de números inteiros como parametro e retorne o somatório dos elementos. O valor deve ser mostrado na main.
-[Respostas](03_vetores/somatorio_vetor.md)
+[Respostas](03_vetores/somatorio_vetor)
 <details><summary>_Clique para ver a dica_</summary>
 ```
 	SOMATORIO(vetor, tamanho)
@@ -135,7 +135,7 @@ entrada um vetor de números L e um número x, determinar utilizando busca linea
 
 **media_vetor:** Crie uma função que receba um vetor de números inteiros como parametro e retorne a media dos elementos.
 O valor deve ser mostrado na main.
-[Respostas](03_vetores/media_vetor.md)
+[Respostas](03_vetores/media_vetor)
 <details><summary>_Clique para ver a dica_</summary>
 ```
 	faca uso da funcao somatorio vista acima.
@@ -150,7 +150,7 @@ O valor deve ser mostrado na main.
 
 **pares_menos_impares:** Crie uma funcao que recebar um vetor de inteiros como entrada e retorne a soma dos elementos pares subtraida da soma dos elementos impares.
 O valor deve ser mostrado na main.
-[Respostas](03_vetores/pares_menos_impares.md)
+[Respostas](03_vetores/pares_menos_impares)
 <details><summary>_Clique para ver a dica_</summary>
 ```
 	SOMA_PARES(vetor, tamanho)
@@ -170,10 +170,10 @@ O valor deve ser mostrado na main.
 
 **rotacao_direita:** Crie a funcao que rotacione um vetor a direita, isso significa colocar seus elementos uma posição adiante com exceção do último elemento que é transferido para a primeira posição.
 Depois de usar a função mostre o vetor na main.
-[Respostas](03_vetores/rotacao_direita.md)
+[Respostas](03_vetores/rotacao_direita)
 
 **uniao_vetores:** Faça um programa que preencha dois vetores A e B com 5 numeros inteiros cada e faça a união de A e B em um vetor C, tal que C não contem elementos repetidos.
-[Respostas](03_vetores/uniao_semrep.md)
+[Respostas](03_vetores/uniao_semrep)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	percorra o vetor A, e para cada elemento de A chame a funcao auxiliar busca linear passando como o parametro o vetor C, se a busca retornar sucesso é porque o elemento é repetido, caso contrario basta inserir o valor no final de C (para isso use um marcador que guardara o indice da ultima posicao)
@@ -190,7 +190,7 @@ Depois de usar a função mostre o vetor na main.
 	<< 1 2 3 4
 
 **intersecao_vetores:** Faça um programa que preencha dois vetores A e B com 5 numeros inteiros cada e faça a interseção de A e B em um vetor C, note que não pode haver elementos repetidos no vetor C.
-[Respostas](03_vetores/intersecao_semrep.md)
+[Respostas](03_vetores/intersecao_semrep)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	use uma variavel auxiliar para guardar onde deve se adicionar o proximo elemento no vetor C.
@@ -215,7 +215,7 @@ Depois de usar a função mostre o vetor na main.
 	<< 3 4 5
 
 **vetores_ordenados:** Faca um programa que receba dois vetores ordenados e faca um merge dos dois em um novo vetor C de forma que o vetor C continue ordenado.
-[Respostas](03_vetores/vetores_ordenados.md)
+[Respostas](03_vetores/vetores_ordenados)
 <details><summary>_Clique para ver a Dica_</summary>
 ```
 	use um marcador para o vetor A, outro para o vetor B.

@@ -14,7 +14,7 @@
 
 07. Desenvolva uma função que responda se um número é primo ou não.
 
-08. Faça uma função que calcule o mdc de dois números.
+08. Faça uma função que calcule oc de dois números.
 
 11. Elabore uma função que retorne como resultado o valor de uma potência de uma base B qualquer elevada a um expoente E qualquer, ou seja, de BE (Sem utilizar funções especiais da biblioteca matemática do C).
 

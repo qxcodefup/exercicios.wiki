@@ -1,23 +1,23 @@
 ### ufc
 *  Fazer uma função recursiva que faça a potenciação na base 2. Receber o expoente  e retornar o resultado.
-[Resposta](08_recursividade/Potencia_de_base.md)
+[Resposta](08_recursividade/Potencia_de_base)
 
 *  Fazer Fibonacci recursivo.
-[Resposta](08_recursividade/Fibonacci.md)
+[Resposta](08_recursividade/Fibonacci)
 
 *  Faça uma função recursiva para saber um número recebido é par.
-[Resposta](08_recursividade/eh_par.md)
+[Resposta](08_recursividade/eh_par)
 
 *  Faça uma função recursiva para saber se um número é primo.
-[Resposta](08_recursividade/eh_primo.md)
+[Resposta](08_recursividade/eh_primo)
 
 *  Faça um programa que lê valores para um vetor de reais de 10 elementos. Criar uma função recursiva que imprima os elementos do vetor e que retorne o somatório dos elementos do vetor através de recursividade.
-[Resposta](08_recursividade/Vet_recursivo.md)
+[Resposta](08_recursividade/Vet_recursivo)
 
 *  Escreva uma função recursiva que calcule a soma dos dígitos de um inteiro positivo n. A soma dos dígitos de 132, por exemplo, é 6.
-[Resposta](08_recursividade/SomaDig.md)
+[Resposta](08_recursividade/SomaDig)
 
 *  Escreva uma função recursiva que receba um número N, inteiro maior que zero, e retorne o fatorial desse número.
-[Resposta](08_recursividade/fatorial.md)
+[Resposta](08_recursividade/fatorial)
 *  Faça uma função recursiva que retorne o N-ésimo número da série de Fibonacci.
-[Resposta](08_recursividade/N_esimo_termo_fibonacci.md)
+[Resposta](08_recursividade/N_esimo_termo_fibonacci)
