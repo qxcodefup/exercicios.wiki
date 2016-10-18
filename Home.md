@@ -6,23 +6,23 @@ Esse repositório tem por objetivo propor vários exercícios simples de program
 
 ### Exercícios
 
-[Condicionais](01_condicionais.md#ufc)
+[Condicionais](01_condicionais)
 
-[Laço](02_laco.md#ufc)
+[Laço](02_laco)
 
-[Vetores](03_vetores.md#ufc)
+[Vetores](03_vetores)
 
-[String](04_strings.md#ufc)
+[String](04_strings)
 
-[Recursão](08_recursividade.md#ufc)
+[Recursão](08_recursividade)
 
-[Funções](09_funcoes.md#ufc)
+[Funções](09_funcoes)
 
 ### IDEs
-[Configure sua IDE.](ides/Readme.md#ufc)
+[Configure sua IDE.](ides/Readme)
 
 ### Baixando para estudar offline
-[Baixando e estudando offline.](offline/Readme.md#ufc)
+[Baixando e estudando offline.](offline/Readme)
 
 ### Última sugestão
 
